@@ -1,0 +1,233 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.nav {
+    background-color: #f4f4f4;
+    padding: 20px 10px;
+}
+
+.link {
+    gap: 50px;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.link a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.menu {
+    flex: 1;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #604D38;
+}
+
+.productos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.producto-card{
+    width: 280px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.producto-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.producto-info {
+    padding: 20px;
+}
+
+.producto-info h3 {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    color: #604D38;
+}
+
+.product-desc {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.4;
+    min-height: 40px;
+}
+
+.precio {
+    color:#604D38;
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.añadir-tarjeta {
+    background-color: #604D38;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.flancito{
+    padding: 40px 5%;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.flan{
+    width: 250px;
+}
+
+.flan img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30vh;
+}
+
+.cuadro{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+.caja{
+    width: 80px;
+    height: 80px;
+    background-color: #24539ce6;;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-a{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+}
+
+.contenedor-b{
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+
+.contenedor-c{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+}
+
+.pantalla{
+    width: 500px;
+    margin: 20px auto;
+    border: 1px solid black;
+}
+
+.encabezado{
+    background-color: lightblue;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido{
+    display: flex;
+    height: 200px;
+}
+
+.menu-lateral{
+    width: 120px;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.area-principal{
+    flex: 1;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.orden{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cajita{
+    width: 100px;
+    height: 100px;
+    background-color: #604D38;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a{
+    order: 4;
+}
+
+.b{
+    order: 2;
+}
+
+.c{
+    order: 1;
+}
+
+.d{
+    order: 3;
+}
